@@ -541,6 +541,267 @@ button {
     }
 
     .footer-content {
+       
+/* ==========================
+   PRICEPILOT — EDITOR
+========================== */
+
+.editor-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.editor-panel,
+.preview-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.editor-panel h3,
+.preview-panel h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #dce1ef;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.service-input {
+    width: 100%;
+    padding: 13px 14px;
+    background: #0b0f19;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    font: inherit;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.service-input:focus {
+    border-color: var(--accent);
+}
+
+.editor-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 25px 0;
+}
+
+.editor-title-row,
+.preview-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.editor-title-row h3 {
+    margin-bottom: 15px;
+}
+
+#serviceCount {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.service-editor-item {
+    padding: 16px;
+    background: #0b0f19;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 13px;
+}
+
+.service-editor-grid {
+    display: grid;
+    grid-template-columns: 1fr 110px;
+    gap: 10px;
+}
+
+.service-input {
+    min-width: 0;
+}
+
+.remove-service-button {
+    margin-top: 10px;
+    border: none;
+    background: transparent;
+    color: #ff7777;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.add-service-button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.editor-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.editor-actions .button {
+    flex: 1;
+}
+
+.editor-message {
+    min-height: 22px;
+    margin-top: 14px;
+    color: var(--green);
+    font-size: 13px;
+}
+
+.preview-panel-heading .label {
+    margin-bottom: 5px;
+}
+
+.preview-panel-heading h3 {
+    margin-bottom: 0;
+}
+
+.live-price-card {
+    background: #0b0f19;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 23px;
+    margin-top: 25px;
+}
+
+.live-price-header {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+}
+
+.live-logo {
+    min-width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #9581ff, #705be8);
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.live-price-header h2 {
+    font-size: 19px;
+    overflow-wrap: anywhere;
+}
+
+.live-price-header p {
+    color: var(--muted);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.live-services-title {
+    margin-top: 23px;
+    margin-bottom: 10px;
+}
+
+.live-service {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.live-service span {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.live-service strong {
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.empty-preview {
+    color: var(--muted);
+    font-size: 13px;
+    padding: 15px 0;
+}
+
+.live-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 13px;
+}
+
+.live-contact span {
+    color: var(--muted);
+}
+
+.live-contact strong {
+    overflow-wrap: anywhere;
+}
+
+.live-branding {
+    border-top: 1px solid var(--border);
+    margin-top: 22px;
+    padding-top: 15px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.preview-disclaimer {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+@media (max-width: 850px) {
+    .editor-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .editor-panel,
+    .preview-panel {
+        padding: 18px;
+    }
+
+    .service-editor-grid {
+        grid-template-columns: 1fr 95px;
+    }
+
+    .editor-actions {
+        flex-direction: column;
+    }
+}
+
         flex-direction: column;
         text-align: center;
     }
