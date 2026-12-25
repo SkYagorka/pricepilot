@@ -332,6 +332,154 @@
     </footer>
 
 
+<!-- РЕДАКТОР ПРАЙСА -->
+<section class="create-section section" id="create">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="label">PRICEPILOT BUILDER</span>
+            <h2>Создайте свой прайс</h2>
+            <p>Заполните информацию о бизнесе и настройте услуги.</p>
+        </div>
+
+        <div class="editor-layout">
+
+            <!-- ФОРМА -->
+            <div class="editor-panel">
+
+                <h3>Информация о бизнесе</h3>
+
+                <div class="form-group">
+                    <label for="businessName">Название бизнеса</label>
+                    <input
+                        type="text"
+                        id="businessName"
+                        placeholder="Например, Studio Beauty"
+                        maxlength="60"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="businessDescription">Описание</label>
+                    <textarea
+                        id="businessDescription"
+                        placeholder="Расскажите о своём бизнесе..."
+                        maxlength="250"
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="businessPhone">Телефон или контакт</label>
+                    <input
+                        type="text"
+                        id="businessPhone"
+                        placeholder="+370 600 00000"
+                        maxlength="40"
+                    >
+                </div>
+
+                <div class="editor-divider"></div>
+
+                <div class="editor-title-row">
+                    <h3>Ваши услуги</h3>
+                    <span id="serviceCount">0 услуг</span>
+                </div>
+
+                <div id="servicesContainer"></div>
+
+                <button
+                    type="button"
+                    class="button button-outline add-service-button"
+                    id="addServiceButton"
+                >
+                    + Добавить услугу
+                </button>
+
+                <div class="editor-actions">
+                    <button
+                        type="button"
+                        class="button"
+                        id="savePriceButton"
+                    >
+                        Сохранить прайс
+                    </button>
+
+                    <button
+                        type="button"
+                        class="button button-outline"
+                        id="clearPriceButton"
+                    >
+                        Очистить
+                    </button>
+                </div>
+
+                <p class="editor-message" id="editorMessage" aria-live="polite"></p>
+
+            </div>
+
+
+            <!-- ПРЕДПРОСМОТР -->
+            <div class="preview-panel">
+
+                <div class="preview-panel-heading">
+                    <div>
+                        <span class="label">LIVE PREVIEW</span>
+                        <h3>Как увидит клиент</h3>
+                    </div>
+
+                    <span class="status">● Предпросмотр</span>
+                </div>
+
+                <div class="live-price-card">
+
+                    <div class="live-price-header">
+                        <div class="live-logo">P</div>
+
+                        <div>
+                            <h2 id="previewName">Название бизнеса</h2>
+                            <p id="previewDescription">
+                                Описание вашего бизнеса появится здесь.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="preview-divider"></div>
+
+                    <h3 class="live-services-title">Наши услуги</h3>
+
+                    <div id="previewServices">
+                        <p class="empty-preview">
+                            Добавьте услуги, чтобы увидеть их здесь.
+                        </p>
+                    </div>
+
+                    <div class="preview-divider"></div>
+
+                    <div class="live-contact">
+                        <span>Контакт для связи</span>
+                        <strong id="previewPhone">Не указан</strong>
+                    </div>
+
+                    <div class="live-branding">
+                        Powered by PricePilot
+                    </div>
+
+                </div>
+
+                <p class="preview-disclaimer">
+                    Это предварительный просмотр. Публичная ссылка
+                    появится после подключения облачного хранения.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
     <script src="script.js"></script>
 
 </body>
